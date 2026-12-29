@@ -1,5 +1,7 @@
 # AI Playbook for the Caribbean and Latin America
 
+<img src="assets/caribbean-ai-playbook-cover.png" alt="Caribbean AI Playbook by Dunkley — illustrated hawksbill sea turtle book cover" width="360" />
+
 A practical public repository for Caribbean and LAC AI adoption: government use cases, local implementation guidance, and reusable responsible-AI templates.
 
 Created by **[Adrian Dunkley](https://adriandunkley.net/)**, physicist and AI scientist, and founder of StarApple AI. Connect with the regional community through the **[Caribbean AI Association](https://caribbeanaiassociation.com/)**.
