@@ -1,0 +1,584 @@
+{
+  "author": "Adrian Dunkley",
+  "repository": "https://github.com/caribbeanai/The-AI-Playbook",
+  "edition": "2027-01-02",
+  "base_revision": "f0559b0ae7e8d3ab1b87140fa5191e56234cb697",
+  "files": {
+    "CONTRIBUTING.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a3fba2fdf6d127bd0c55b1d5d6f374ff557d1861b99e2f6b6f4f9c2b31e7cd42"
+    },
+    "LICENSE": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "b1d7fb868fda6bfb266c407b489cb3614ec759c2"
+    },
+    "README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e94b162a6e2d818d77e9be9978ef747b5921f13011aea58722c9e2da53539969"
+    },
+    "assets/caribbean-ai-playbook-cover.png": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "0df64ddfeced34587ca3dce9f907d9148288e039"
+    },
+    "docs/discoverability.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d931ad549906ebf5339846af6e9c89a67018df62304dd59b88de4f617408e9e1"
+    },
+    "docs/using-this-repository.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "af55beebec716f6bcdae67f1499785109a67a6592a5e180b767330d9c9fca8d1"
+    },
+    "government/README.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "8b80b848fb35309fb79680d1b805b285ffc17aa2"
+    },
+    "government/caribbean-readiness.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "88cc21e5cfb76566e2208ba2a93dbc7405b8593f44de49dd9d30ede919789cdf"
+    },
+    "government/sources.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c9a3ca52e4103f4ab392e15b91ab81dbf228ac427f00ab1c1f10ecb03bf98233"
+    },
+    "government/turtlebird/README.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "551f73d82fac992ef8d055a82e109a1acb2c2450"
+    },
+    "government/turtlebird/assess.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "1e26b489a25e9b8d1b6c1bc3c14463f8e0ecdf7c"
+    },
+    "government/turtlebird/assets/turtlebird.jpg": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "8edaa94bb2320d3fae48c38183564f6cd9c4aabb"
+    },
+    "government/turtlebird/examples/monitoring.csv": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "783eb5f3e0bad346f945d4e7eb2576490b5f579f"
+    },
+    "government/turtlebird/examples/policy.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "5db2e316875c69fadafc19b4ba6e1910829de5c8"
+    },
+    "government/turtlebird/examples/validation.csv": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "9b362b3785174ed15b89eedc1314d26591908b47"
+    },
+    "government/turtlebird/framework.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "cac99e8a71273fe8e9bd8a2aaeeadbc41d3c830f31bbbf82b364832b69627dec"
+    },
+    "government/turtlebird/records.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "56f3b53dce93c6ae2c39fb11039e0377e1458adeee707119d15242502d01bffb"
+    },
+    "government/turtlebird/tests/test_assess.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a471c0d92b5d18d285e185cad86582c45e311a60b5a140f8ea5ff1f6851686e4"
+    },
+    "government/use-cases.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "ab80c31379b66dd62084e746af7ad37b8cdc5dbe"
+    },
+    "government/use-cases.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6902c0254fd23fb8b830fee33fc57fca450fbdccd4dd823b0994cf17c35a89f9"
+    },
+    "llms.txt": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d1acdc5a311b27939e1a467f6d55b319fc0fb55851055f8f69d1d1367e95d0a1"
+    },
+    "robots.txt": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "332b9d34e4b741082b6c7bb523d73b89e6818f6b"
+    },
+    "scripts/validate_content.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c7177cb9ad7c7b72d225638b2ec3cbe472ba0fbb4e90f75e7bfcc4653bbf3080"
+    },
+    "templates/government-pilot.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "2bde9a3a0aea685ca5c52f1653d44ea86d39cc1596ac89cebddf1ec75c59b6d4"
+    },
+    "ATTRIBUTION.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "4b01ad2c81b38288f14c9a639e471ecfea231afd3691a8a9be4fcbdc962f7c3e"
+    },
+    "BOOKS.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6905ae0652eee6b072acb5610ac8f65680cac71c26ac7cfc59c765be1586fe35"
+    },
+    "CITATION.cff": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d359bc0b6634d53fa0d17457b51adc7ec1564d97fa710eba9b410c8f0ba2ddcb"
+    },
+    "MAINTAINING.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d4188d5928c22205353a0c0b5aa68851e1b63083f23d17a713eb78419ff4266b"
+    },
+    "assets/diagram-credit.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "dc59ed07b3773664ab866498a352db3da5e39fcaf25c1852ebfbf99fa84c1872"
+    },
+    "assets/editions/anguilla.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b64731fc84da7791fadcb57a21bc506bcfd49a610dc7affb469525c3431a8ddf"
+    },
+    "assets/editions/antigua-and-barbuda.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f5b5fd22f70b2b51fbe0950fe5cb49469d99b10c49b86f353aaa581ab4df5cef"
+    },
+    "assets/editions/aruba.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5fc532b790b4e228ed36a279d7312f4be7d2ab785160cd7056c66ea6e57dd535"
+    },
+    "assets/editions/bahamas.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "488e30cae1ccd287f457dd48be76870ea9130b45a2dd18edba50352c45bb64cf"
+    },
+    "assets/editions/barbados.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e21926ad48985038293cb93f0eba5326de2251a2eee84be6725a7875d9b81415"
+    },
+    "assets/editions/belize.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "96d62805f4686757f4f33fb70dd6baf66e067dcb64383fc9a0fbf8512916f148"
+    },
+    "assets/editions/bermuda.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "803f23be4e0016567dd13da2ce035416f2a93a12c30b2fb781159f083f2979f4"
+    },
+    "assets/editions/bonaire.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "201b2ae15b573559f5e42a2527f9d4be96f8e3f9362eafb60e3827ae6f5d426f"
+    },
+    "assets/editions/british-virgin-islands.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6f6ed43f2e53765baffceaebd13d3359e82a880f69d2abb01f5391b70d51afff"
+    },
+    "assets/editions/cayman-islands.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5fb0ae0790b76fbfdc262010bf0eb63f5b3f99c16481d904a97e041b94be380f"
+    },
+    "assets/editions/colombia.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "605d03a1a3f7c8414336ef97a08c2cb381493603bcf63652568740b97a92ed52"
+    },
+    "assets/editions/costa-rica.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "038e55662f42f901e9a536e978d0dea005fcfc7ed2f64074d81f6cf96330eba4"
+    },
+    "assets/editions/cuba.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "07bf03ef3bf3fb1f31ab79fd0818fc1b632d6e18db07aa914b1a1e1e43bbda28"
+    },
+    "assets/editions/curacao.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "2802858ff554f9c947c1de0510b37a1edba4b4d3eeefede4114791f143ebb0e4"
+    },
+    "assets/editions/dominica.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e31f2a742a4dca827313313955175ce7aafb839e75368a98caf47e3c7034f5e6"
+    },
+    "assets/editions/dominican-republic.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e773180730602e201931971de70468672fdaab99ef6b6c0e8346720286cc1451"
+    },
+    "assets/editions/el-salvador.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1cde294b0dd832a4c684058312946932a1799971f160b13a6011127535ffab0a"
+    },
+    "assets/editions/french-guiana.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "16603db4ed62f5ef302bc81c905fb1aa72a3e0efe78255e4c764dc215770166a"
+    },
+    "assets/editions/grenada.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "48bf2f9e531c62ea65994534ba343a3b1639b996371a74c8d9b2d0b5bbb70c0f"
+    },
+    "assets/editions/guadeloupe.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e778392589ad906e4f8729fa7d3ef604e4c99d2eddbedb865c3cfa9cd776f3be"
+    },
+    "assets/editions/guatemala.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "7c25020b5aa8e46382ada9d84e02d73da404f98b6c790af464d631a8f6438c49"
+    },
+    "assets/editions/guyana.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "aae24015057fe47dcabad0d84019aa2ec4e8c821313ea9533b5d0397cda96553"
+    },
+    "assets/editions/haiti.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "298fddc7575eda0680f5e5a026fdf020cdb422ab47ec474b5778ed95b761e9bc"
+    },
+    "assets/editions/honduras.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "eeaad42ccccdf4f698b9e0d00ac04e53aa7909942ebb2647b712d1807caac5eb"
+    },
+    "assets/editions/jamaica.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ae02cc1bf08e216a3f79754af6611db8dbbd7286e57ff65ee88766f736ddb787"
+    },
+    "assets/editions/martinique.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "7cdf53985c0bbf94147ad60333732cbf9b5b0e35600dc69e56c7039ce5d43e72"
+    },
+    "assets/editions/mexico.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "7a88eaa1c9cd9664a57a7fdfaff3a1db7123dce438785e9319d4d57c42efc683"
+    },
+    "assets/editions/montserrat.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6eeccf481788a0fb5ab38d8b511f6d6eaa03035d9353323779c097db1f12c3b6"
+    },
+    "assets/editions/nicaragua.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5f6d131035edf0920e721300771ebd4051f19acad3056bf0eb8d9c8aff3eccd9"
+    },
+    "assets/editions/panama.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ad44ffd1f0fd479be0b8691a942ab9f2e9abd5d40e614b1125f383e102557b9a"
+    },
+    "assets/editions/puerto-rico.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "27563c13dd869edbff98cae3e4a7940a1df13cf2e2452c5a0c693baf8239588c"
+    },
+    "assets/editions/saba.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "dc777bc6b26eb578fe9a6bc2c874e7a832796da12cbca995aa6431613c5c2dff"
+    },
+    "assets/editions/saint-barthelemy.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3905325b04c4b723daaeb7da073a758a2783eaa5d9d9b30538e5d6015153bbc4"
+    },
+    "assets/editions/saint-kitts-and-nevis.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f51b6b8c3027d899ceab378884b049894580d0c621da0c44d1a9e47595181c66"
+    },
+    "assets/editions/saint-lucia.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1b27cd66649f767a7dae41ec1b4eb717839d083f57918dbfeb6f67c51bdc0207"
+    },
+    "assets/editions/saint-martin-french-part.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "50ca76bd0dcebc40278e0f25d966479497ee71f905cb336ef44fe95655d0360b"
+    },
+    "assets/editions/saint-vincent-and-the-grenadines.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ffc38d9defccd892317404caf826e63206d101e0b7c5480456ee65eb1fa10556"
+    },
+    "assets/editions/sint-eustatius.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e12c2987df9bb41e96f52ae034f46b23556982c2504468d599890aafd580ab38"
+    },
+    "assets/editions/sint-maarten.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "392cb7e4532f821b0f403b5e4b882c20b43ea0a874216c9238fb1886a75d4293"
+    },
+    "assets/editions/suriname.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b06343768b50406a24ae5b82bc91a7fab65d442c2362d671ea3184cea16b7dc2"
+    },
+    "assets/editions/trinidad-and-tobago.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c8f59904dbf621d47486f6f8b4ea1f50faa00799e97b38f068e65ec485ff297d"
+    },
+    "assets/editions/turks-and-caicos-islands.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "dbda4d4eb4f900f40a1382ae5c94bb6c753020ac448b0b09e652b83cf4eb7014"
+    },
+    "assets/editions/united-states-virgin-islands.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b101aadc2633dbddefa5b5ffbc02fcf6fccf1a2739755f09406f8eb06eb5b5a8"
+    },
+    "assets/editions/venezuela.jpg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "75a6cec7dbc77980ea06f37efcf0a9ebdf9765bfd292aa1a062713eb31cb314c"
+    },
+    "countries/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "776e01721181b7267d5a1739ec895ca2e1906b606a6e02ae9f308896834c7b86"
+    },
+    "countries/anguilla/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "bebfcb80a7263f798f1892ef3fd83f6729ca4377a90c0601119cc9d1ef613aad"
+    },
+    "countries/antigua-and-barbuda/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "90c67b1263ff79fe4fc86d0500ac875356bf2809da764a7795d3a70948f10448"
+    },
+    "countries/aruba/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "02ca2806c724a4be4f5390e1d6e3409386c78d48eb780530bec2bd9a973a4d86"
+    },
+    "countries/bahamas/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "86a71036561b6fadbfeb65966787e89a1fc393a2d3430a92038ee5d047dcb99c"
+    },
+    "countries/barbados/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "859d1606f19ad3ad06c6df857a0f4fb5e8144df25d5abec35d3ca826a86775f1"
+    },
+    "countries/belize/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b6aa31cd95fbc09320602f6a456c01e141627486d02725f5a5135f2558858f8c"
+    },
+    "countries/bermuda/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d2c8af5662004e452ccced1c0cc5ec7cf9fa89d1d361bae002c3ba58d2ba782d"
+    },
+    "countries/bonaire/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "9cc2b717433589fdca5c62cb3dd9e95410880bbc06ff0d4bb64dd28c9d42ede2"
+    },
+    "countries/british-virgin-islands/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "064b01cda4af3cfbe837f5718aa2e0c1ff9f4da94ff9a7e886dc9f817da3eaca"
+    },
+    "countries/cayman-islands/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "11fef22fbaf9005f006073fd58dcc88ced93a16b3c908e77f5801106953d2cf1"
+    },
+    "countries/colombia/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "180cccde8912f8e1a893018c4e28a527291498b0814e0e358820412dea419d72"
+    },
+    "countries/costa-rica/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "7c842939d8c56565d70e062a1ababbc0de394d8e07d7ed88af36e27a750df00a"
+    },
+    "countries/covers.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c09e0aaf860de772eae5a8d8a810f73ca05a51df245c3b563fb2de7cf19a22cc"
+    },
+    "countries/cuba/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3232adfdbb26ee1871f0289d872c30d3a70c6c07dd2c03d0ca3967558402e58f"
+    },
+    "countries/curacao/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b48e24da2edaff7ec91efa1913dda44af284c74a455a48bd39d5b7b6784d6b03"
+    },
+    "countries/dominica/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "560fae8df2b516b8053dca5a0c371cb451369f8c1df7046e171915ac409111b7"
+    },
+    "countries/dominican-republic/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "87f70429f2cd16ca45af4f42aaa92b0357fabf656f6e61e5f684e9cb54726b60"
+    },
+    "countries/el-salvador/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "eda1891784e1f18bf988bfb2bb7634a52f05ab728ff6dc8f017a7668ee4a22bb"
+    },
+    "countries/french-guiana/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f7f83c466642fc0440d3fbdd4d8ee0decca7dcc8fc940bc3953236a831e7e1da"
+    },
+    "countries/grenada/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6710d59cda96fdfb8cf7851fa0f9c86a44cbd4f9ad63fd2136ab62ac638fe13d"
+    },
+    "countries/guadeloupe/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "37ddf5fa0c201e53f330edebd39f5a2b460bcf58a5a16bdfd5e2056f25b691ec"
+    },
+    "countries/guatemala/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5f06453c8fdaf631c7dcc28b43f6128a3263f3001c24a258e4569e68b8b080ed"
+    },
+    "countries/guyana/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "de754914a7c7959734321fe4a285518e26a7998bc6d483d3d3932219ea895939"
+    },
+    "countries/haiti/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "13c119dc754f3bebc6ed78a4dae3ce92cd9d80f46c926570dd779f71bba6dc45"
+    },
+    "countries/honduras/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e1e6648d2c1bbef71deb7c231ac07dfc1206ead87304e2e23ae382ecf7ef0a74"
+    },
+    "countries/jamaica/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "19a13014aeccc50b9ad4bcdf598670519a292c7570de9ca2bd355de87fc9ea48"
+    },
+    "countries/martinique/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "7c440d79414517356cbaac097f119021ef425815bbae2d25db7f40611e531d55"
+    },
+    "countries/mexico/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "182b7d9f630793f02c01a7fcbb25304df33fa7b57891a530505ce12156dc3423"
+    },
+    "countries/montserrat/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "17abb797fd7a25c72f23e2da4e40cabfe3818a012baa94e03a553bfbe5865ecf"
+    },
+    "countries/nicaragua/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1ea6f1c2e6132689af23a8fd182308f349b91b0e012efc0eea6f17e4df4d5a63"
+    },
+    "countries/panama/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "77c5c8798549061530a6939a7a5fa0554ef468a9203372cc4d413480459a4536"
+    },
+    "countries/puerto-rico/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "525e12da2980cf23a24033e1b278e87d320bdc8376c072dcf46b8a4016c00b10"
+    },
+    "countries/saba/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c7f4dc1f3b11b6e7c1d18795ad49fe637394af6c2b5534732b9e747a6a223594"
+    },
+    "countries/saint-barthelemy/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5dc49d1ad8d8b747a5c6b5a9f9d0482f29c4b39b661371b18289055f55362694"
+    },
+    "countries/saint-kitts-and-nevis/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "197f013729e8016ad7881843c71850fe6b8668ab4daf55e4a3edcaee6b6bcd2e"
+    },
+    "countries/saint-lucia/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6d84af1092d3c2e3ce000a68a20625a8b839484deed0d56e841ba5a1ecc1e91d"
+    },
+    "countries/saint-martin-french-part/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e5173d67b9ba76856a01202ae86eaa33cc45db46c3f79f0032f43ce8f92e1fd9"
+    },
+    "countries/saint-vincent-and-the-grenadines/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "787e5a468af2258229255e40940197ee0b4409583d9a9df92e78ca3fd164f033"
+    },
+    "countries/sint-eustatius/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "55c679ac38641e22fddece7cb974dd524903cf40ea169dd6e61fdb30930c62e3"
+    },
+    "countries/sint-maarten/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d59387ce9221ca43d7e5bbd1dd38100babcce5f9711d7ce061347097f56f0501"
+    },
+    "countries/suriname/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "002c2bc13eb5f41d9cbf6bdd96a4eca64cd85e5ec8a2e2b0deb630a6503a05a6"
+    },
+    "countries/trinidad-and-tobago/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b4bc89a4527a98042bb5a2d556f0e11de24fb14dbc77fc18045d322c49a49fc0"
+    },
+    "countries/turks-and-caicos-islands/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "7b2fff8c059a64c4e9f078e214289bb409a1dfcc8eb01b87dd2bd30e6b954103"
+    },
+    "countries/united-states-virgin-islands/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "928109cb2e838692b51d1df4d1cd3d28ccb77a4fef75c8a2c9f6e3b78eb439e5"
+    },
+    "countries/venezuela/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6787fdc041ebdcf554ca5402f3276d89860d3691dea40fd4a62992bb7b6cbd20"
+    },
+    "field-course/01-choice.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "aa9a262699db3149084f36d14cea7b4a63ec0e3786407c1391a6c957420b4873"
+    },
+    "field-course/02-brief.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "2a08a612ff09be0f28e165e6ff09d157392d144e3b8e449a919e9315e3f6949c"
+    },
+    "field-course/03-trials.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3c15effbc849000293aadb507848e2488dcaad3021c64f727358a9af8a732400"
+    },
+    "field-course/04-value.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ce41165c79702dc58b397106f3ac393d90bd18c7712f8def05fbb339adc34420"
+    },
+    "field-course/05-controls.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3980156537fd9f6f41ed830786e309d8127db8939405ae867a464f3f9bb6337e"
+    },
+    "field-course/06-decision.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "cde9c539f139ba72b4216743229f3abf54d3d12818e893968cc7ad147c22a1ee"
+    },
+    "field-course/07-workshops.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "39c7cd00e15e37cef0b0b89104db50326958be64f60b0f81e0b15afbb0ef26c8"
+    },
+    "field-course/08-evidence.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "38ca7271d8f2c80652e8c543a941abfa70de87891bf82ec50ac975c103b3a6d8"
+    },
+    "field-course/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b1a4e2db96354956c9c0fbf31d0c246cb1bfe8a21b99960440e7cffbbf2a0848"
+    },
+    "field-course/decision.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "9bb8c27f4b3f3a73b93286b2fc8cd4ac6cc7136bdc8bcc4f81b3ad8d177ed7e1"
+    },
+    "field-course/practice.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "be5607d390a34f2dfbb8fed6fe1f7aafa4c9ed617c3b6894adf4a83677a239a9"
+    },
+    "field-course/practice.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b25c8390647d4b8e11fc766a010b71a71a2b6d32f2418c33e6a5035a937d18c3"
+    },
+    "field-course/prompts.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ed91db7b429680ce76342d8eb94bd93435236d778d8f10d9240c0d5009e11ed9"
+    },
+    "research/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "203b472d8a0d1b0c659db19deb1e3f52620c0dc179bfc7b3c2bcaf2861fb3f2f"
+    },
+    "research/caia-december-2026.csv": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "2c4be89159d5184eb8b3db3e794060f4421ca01eac321312b31e26bbff193824"
+    },
+    "research/evaluation.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "f4689284ce8bc9e1953093184aefccb40498652269b5c949e9d301f9996983fe"
+    },
+    "research/index-lab.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5075cdb6981ba6930a60d6425f053395303228e3dcd08c75b9278e3b22e010d3"
+    },
+    "research/indices.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d1c1b8cfe63808071c406f4e0e0d4185f3143210c5ffed155122426b5f5f53a7"
+    },
+    "research/pilot.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "17fd71675ff092d9bea4699660efa6d7b723c9d86fd1e8d6eb61221de3ed18f7"
+    },
+    "research/review-capacity.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "6eb257555046e4bc1ed8439b00b6b1b68b0af27eb63c4bd405aaeec86440e95d"
+    },
+    "research/sector-labs.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "2d427798211903e965d18b3d2149b57fb1cff363ad9d40f7d54c683bde7f6250"
+    },
+    "research/verify_indices.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "0f3357ec8c3d654f49a5dba4fce8c53420e86f93f984faf13c53ad5059cde485"
+    },
+    "templates/pilot-records.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "cb6c60e49d0292187566fecf8628c84164f1604bb34efa605d75ee00a82d9b6b"
+    },
+    "templates/readiness.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "05e2360593f294d754658ed8ca9ba237c6bc15984ad68fc438a4ae3953e8e639"
+    },
+    "verify_book.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1be2e5e30f8d2b9455f133be423641c3105a23a433d6228cc86b16570cfabdb5"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 405" width="880" height="405" role="img" aria-labelledby="title desc">
+<title id="title">Nine checks fit before opening</title>
+<desc id="desc">An illustrative print shop has 12 draft replies to check. One supervisor has 36 minutes. At four minutes per reply, nine can be checked and three must wait. Diagram by Adrian Dunkley.</desc>
+<metadata>Author: Adrian Dunkley. Source: https://github.com/caribbeanai/The-AI-Playbook | Fictional example.</metadata>
+<rect fill="#faf7ef" width="880" height="405" rx="12"/>
+<g font-family="Arial, sans-serif" fill="#15343d">
+<text x="44" y="46" font-size="17" letter-spacing="2" font-weight="bold" fill="#126457">PRINT SHOP   /   WORKED EXAMPLE</text>
+<text x="44" y="99" font-family="Georgia, serif" font-size="42" font-weight="bold">The counter opens in 36 minutes</text>
+<text x="44" y="137" font-size="22">One supervisor needs four minutes to check each of 12 replies.</text>
+<path d="M44 179 h581 M638 179 h190" stroke="#15343d" stroke-width="2"/>
+<path d="M631 169 v110" stroke="#a7542d" stroke-width="3" stroke-dasharray="5 5"/>
+<rect x="44" y="194" width="57" height="62" fill="#105d54" rx="4"/>
+<text x="72.5" y="233" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">1</text>
+<rect x="110" y="194" width="57" height="62" fill="#105d54" rx="4"/>
+<text x="138.5" y="233" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">2</text>
+<rect x="176" y="194" width="57" height="62" fill="#105d54" rx="4"/>
+<text x="204.5" y="233" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">3</text>
+<rect x="242" y="194" width="57" height="62" fill="#105d54" rx="4"/>
+<text x="270.5" y="233" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">4</text>
+<rect x="308" y="194" width="57" height="62" fill="#105d54" rx="4"/>
+<text x="336.5" y="233" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">5</text>
+<rect x="374" y="194" width="57" height="62" fill="#105d54" rx="4"/>
+<text x="402.5" y="233" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">6</text>
+<rect x="440" y="194" width="57" height="62" fill="#105d54" rx="4"/>
+<text x="468.5" y="233" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">7</text>
+<rect x="506" y="194" width="57" height="62" fill="#105d54" rx="4"/>
+<text x="534.5" y="233" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">8</text>
+<rect x="572" y="194" width="57" height="62" fill="#105d54" rx="4"/>
+<text x="600.5" y="233" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">9</text>
+<rect x="638" y="194" width="57" height="62" fill="#f2d9bd" rx="4"/>
+<text x="666.5" y="233" text-anchor="middle" fill="#6c310f" font-size="23" font-weight="bold">10</text>
+<rect x="704" y="194" width="57" height="62" fill="#f2d9bd" rx="4"/>
+<text x="732.5" y="233" text-anchor="middle" fill="#6c310f" font-size="23" font-weight="bold">11</text>
+<rect x="770" y="194" width="57" height="62" fill="#f2d9bd" rx="4"/>
+<text x="798.5" y="233" text-anchor="middle" fill="#6c310f" font-size="23" font-weight="bold">12</text>
+<text x="44" y="293" font-size="22" font-weight="bold" fill="#105d54">9 checked before opening</text>
+<text x="638" y="293" font-size="22" font-weight="bold" fill="#6c310f">3 still waiting</text>
+<text x="44" y="333" font-size="21">Keep the last three drafts on hold or send them to the manual desk.</text>
+<text x="44" y="378" opacity="0.68" font-size="16">Adrian Dunkley    ·    https://github.com/caribbeanai/The-AI-Playbook</text>
+</g></svg>

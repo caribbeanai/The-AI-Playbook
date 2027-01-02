@@ -1,12 +1,14 @@
 # Discoverability and publishing notes
 
+*By Adrian Dunkley*
+
 ## Repository discovery
 
 The public repository is [caribbeanai/The-AI-Playbook](https://github.com/caribbeanai/The-AI-Playbook). Its descriptive README, linked government catalogue, topic-relevant headings and verified attribution make the content understandable to people and search tools. GitHub's About description, topics and website field complement that content.
 
 Suggested topics: artificial-intelligence, caribbean, latin-america, caricom, government, public-sector, ai-governance, responsible-ai, use-cases, digital-government, small-island-developing-states, ai-playbook.
 
-The website link used in this edition is the verified Playbook deployment, [aiplaybooklac.netlify.app](https://aiplaybooklac.netlify.app/). A custom domain should replace it only after ownership, routing and canonical behaviour are verified. The separate maestrosai signup landing should not be silently substituted for the Playbook's content site.
+The [regional Playbook](https://aiplaybooklac.com/) carries the related online guides. The [repository directory](../countries/README.md) links directly to each chapter, including local tasks and institutional sources. Each chapter links to the full directory.
 
 ## What the files cannot do
 

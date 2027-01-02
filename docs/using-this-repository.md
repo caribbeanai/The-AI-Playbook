@@ -1,5 +1,7 @@
 # Using this repository
 
+*By Adrian Dunkley*
+
 [Back to the Playbook](../README.md)
 
 ## Five practical uses

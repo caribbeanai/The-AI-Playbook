@@ -1,15 +1,18 @@
 # AI Playbook for the Caribbean and Latin America
 
 Public repository: https://github.com/caribbeanai/The-AI-Playbook
-Playbook website: https://aiplaybooklac.netlify.app/
+Playbook website: https://aiplaybooklac.com/
 Author: Adrian Dunkley, physicist and AI scientist, founder of StarApple AI.
 Author website: https://adriandunkley.net/
 Regional community: Caribbean AI Association, https://caribbeanaiassociation.com/
-Updated: 2026-10-17
+Updated: 2027-01-02
 
 This public educational repository contains proposed Caribbean government AI use cases and implementation templates. It does not claim these patterns are deployed systems or validated clinical, legal or safety-critical tools.
 
 ## Contents
+- countries/README.md: 35 Caribbean country and territory lessons and nine mainland comparisons.
+- field-course/README.md: twelve-week pilot, worksheets, prompt cards and acceptance costs.
+- research/README.md: CAIA studies, December index data and reproducible scenarios.
 - README.md: repository overview and starting paths.
 - government/README.md: government introduction, readiness levels and a 90-day pilot approach.
 - government/use-cases.md: 39 proposed patterns across 13 ministry/function areas.

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Author: Adrian Dunkley
 """Standard-library checks for the public playbook documentation."""
 import json
 import re

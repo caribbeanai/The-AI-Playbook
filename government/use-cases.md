@@ -1,5 +1,7 @@
 # Ministry and public-service use-case catalogue
 
+*By Adrian Dunkley*
+
 [Return to government playbook](README.md)
 
 **39 proposed use cases · 13 functional areas · 3 readiness levels.** All examples are fictional planning patterns. No card claims a deployed government AI system. Local mandates, ministry names and risk classifications vary.

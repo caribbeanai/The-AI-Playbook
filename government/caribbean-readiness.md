@@ -1,5 +1,7 @@
 # Caribbean readiness and safeguards
 
+*By Adrian Dunkley*
+
 [Return to government playbook](README.md)
 
 ## Design for the actual jurisdiction

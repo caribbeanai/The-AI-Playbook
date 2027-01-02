@@ -1,5 +1,7 @@
 # Official evidence and reference boundaries
 
+*By Adrian Dunkley*
+
 [Return to government playbook](README.md)
 
 Sources checked on 17 October 2026. The catalogue is original implementation guidance. These sources establish institutions, policy, standards or existing digital services; they do **not** establish that the 39 proposed AI use cases are already deployed. Recheck current editions and local law before procurement or operation.

@@ -1,5 +1,7 @@
 # TurtleBird field guide
 
+*By Adrian Dunkley*
+
 A public body should be able to point to the evidence that justified an AI release, the person who made that decision and the procedure staff can follow if the service fails. TurtleBird gives a team a place to record all three. Use this guide with the [working records](records.md) and the [offline assessor](README.md).
 
 ## 1. Set the limits of the pilot
@@ -47,6 +49,8 @@ flowchart TD
     E -->|More evidence needed| D
 ```
 
+[<img src="../../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/caribbeanai/The-AI-Playbook"/>](https://github.com/caribbeanai/The-AI-Playbook)
+
 The [assessor](assess.py) checks counts and rates against a policy file. It also holds a validation run when a critical model failure is recorded. The human decision can consider other evidence, including baseline performance, qualitative feedback, reviewer workload and whether the manual service can absorb a rollback. Sign the decision and record the approved scope, model and source versions.
 
 ## 3. Monitor the live service
@@ -72,6 +76,8 @@ flowchart TD
     G --> H["Retest and get restart approval"]
     E --> H
 ```
+
+[<img src="../../assets/diagram-credit.svg" width="600" alt="Adrian Dunkley · github.com/caribbeanai/The-AI-Playbook"/>](https://github.com/caribbeanai/The-AI-Playbook)
 
 ## 4. Practise a stop and restart
 

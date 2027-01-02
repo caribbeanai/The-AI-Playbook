@@ -1,5 +1,7 @@
 # Contributing
 
+*By Adrian Dunkley*
+
 Contribute corrections, jurisdiction-specific adaptations and tested implementation lessons through an issue or pull request. Keep examples public, synthetic or appropriately anonymised and authorised for public release. Removing names alone is not anonymisation in a small community.
 
 ## A useful submission

@@ -1,30 +1,56 @@
-# AI Playbook for the Caribbean and Latin America
+<p align="center"><img src="assets/caribbean-ai-playbook-cover.png" alt="Caribbean AI Playbook by Adrian Dunkley, illustrated hawksbill sea turtle book cover" width="310" /></p>
 
-<img src="assets/caribbean-ai-playbook-cover.png" alt="Caribbean AI Playbook by Dunkley — illustrated hawksbill sea turtle book cover" width="360" />
+# Caribbean AI Playbook for business and government
 
-A practical public repository for Caribbean and LAC AI adoption: government use cases, local implementation guidance, and reusable responsible-AI templates.
+By [Adrian Dunkley](https://adriandunkley.net/)
 
-Created by **[Adrian Dunkley](https://adriandunkley.net/)**, physicist and AI scientist, and founder of StarApple AI. Connect with the regional community through the **[Caribbean AI Association](https://caribbeanaiassociation.com/)**.
+[Find your country or territory](countries/README.md) · [Run a twelve-week pilot](field-course/README.md) · [Open the CAIA research](research/README.md)
 
-- **[Read the Playbook website](https://aiplaybooklac.netlify.app/)**
-- **[Start the government playbook](government/README.md)**
-- **[Use the TurtleBird AI safety toolkit](government/turtlebird/README.md)**
-- **[Explore 39 government use cases](government/use-cases.md)**
-- **[Download the structured catalogue](government/use-cases.json)**
+A ferry is late. Your guest wants to know whether a driver will wait. An AI assistant can draft the reply in seconds. Who can promise the ride? [Try the first exercise](field-course/02-brief.md) with a colleague and a printed policy.
+
+## Table of contents
+
+| Section | Start with a decision |
+| --- | --- |
+| [1. Countries and territories](countries/README.md) | Choose a local case from 35 Caribbean jurisdictions and nine mainland comparisons. [Browse the illustrated editions](countries/covers.md). |
+| [2. The twelve-week course](field-course/README.md) | Decide whether a guesthouse should pay for AI drafting. Compare preparation, checks and callbacks with a printed answer card. |
+| [3. Sector workshops](field-course/07-workshops.md) | Reconcile a produce order, translate a school notice or check a dispatch register. |
+| [4. CAIA research and data](research/README.md) | Reproduce the December 2026 indices, inspect missing inputs and calculate a change in assumptions. |
+| [5. Government services](government/README.md) | Select one of [39 proposals](government/use-cases.md) and assign an owner. [Structured catalogue](government/use-cases.json). |
+| [6. TurtleBird](government/turtlebird/README.md) | Test the evidence for release and rehearse a pause. |
+| [7. Documents to copy](templates/pilot-records.md) | [Prompt cards](field-course/prompts.md) · [20 checks](templates/readiness.md) · [Procurement and pilot template](templates/government-pilot.md) |
+| [8. Evidence and methods](field-course/08-evidence.md) | Separate a published result from an estimate, a proposal or an invented example. |
+| [9. Teaching and maintenance](MAINTAINING.md) | Check a lesson with a reader, cite a revision and test links. |
+
+### Start with a local question
+
+[Will a spelling change hold up a Jamaican grant?](countries/jamaica/README.md) · [Has water demand risen in Barbados?](countries/barbados/README.md) · [Which guides did a tourism assistant leave out in Mexico?](countries/mexico/README.md)
+
+### Work offline
+
+Download the repository using **Code → Download ZIP** and extract it. Read the Markdown files in a text editor. For a calculation, run these commands from the extracted folder using Python 3.10 or later. The exercises use the standard library and need no API key. Open the [cost notebook](field-course/practice.ipynb) or [index notebook](research/index-lab.ipynb) in a Jupyter environment if you want to change the examples.
+
+```bash
+python3 field-course/practice.py
+python3 research/verify_indices.py
+python3 scripts/validate_content.py
+```
+
+I founded StarApple AI and have worked with the Caribbean AI Association on the research used here. See the [credits and interests](research/README.md#credit-and-disclosure). The [regional Playbook website](https://aiplaybooklac.com/) also covers professions and industries across Latin America and the Caribbean. The [earlier website address](https://aiplaybooklac.netlify.app/) is retained for readers of previous editions.
 
 ## Choose a path
 
-| You are… | Start here | Useful outcome |
+| Your role | Start here | Useful outcome |
 | --- | --- | --- |
 | A minister, permanent secretary or agency leader | [Government overview and 90-day approach](government/README.md) | Choose a bounded service problem and accountable owner |
 | A frontline public-service officer | [Assistive use cases in your functional area](government/use-cases.md) | Draft, summarise or find approved information with review |
 | A digital, data or technology team | [Caribbean readiness and safeguards](government/caribbean-readiness.md) | Plan data, integration, evaluation and continuity controls |
 | A procurement, legal, security or audit officer | [Pilot and procurement templates](templates/government-pilot.md) | Ask concrete questions and define acceptance/exit gates |
-| A business, educator or regional practitioner | [Repository use guide](docs/using-this-repository.md) and [Playbook website](https://aiplaybooklac.netlify.app/) | Adapt the material to your context without treating it as a deployed product |
+| A business, educator or regional practitioner | [Repository use guide](docs/using-this-repository.md) and [Playbook website](https://aiplaybooklac.com/) | Adapt the material to your context without treating it as a deployed product |
 
 ## Government coverage
 
-The catalogue contains **39 proposed patterns across 13 ministry/function areas**, each spanning **assistive**, **workflow**, and **advanced governed** levels:
+The catalogue proposes 39 uses across 13 public functions. Each function includes assistance with a task, a wider workflow and an advanced option with additional oversight.
 
 1. Finance, revenue and customs
 2. Agriculture and food security
@@ -53,4 +79,8 @@ Local languages and dialects, small populations, uneven data, hurricane resilien
 - [Discoverability and publishing notes](docs/discoverability.md)
 - [MIT licence](LICENSE), preserved from the original repository
 
-The repository provides educational guidance, not legal, medical or engineering advice. Source documents retain their own rights. Never upload private client, citizen, child, patient, employee, taxpayer, security or confidential government data here.
+These lessons are for education. Obtain relevant local professional advice before making legal, medical or engineering decisions. Source documents retain their own rights. Never upload private client, citizen, child, patient, employee, taxpayer, security or confidential government data here.
+
+## Citation and editions
+
+[Cite this book](CITATION.cff) · [Attribution and integrity checks](ATTRIBUTION.md) · [DUNKLEY book directory](https://github.com/caribbeanai/The-AI-Playbook/blob/main/BOOKS.md)
