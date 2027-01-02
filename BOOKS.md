@@ -2,6 +2,8 @@
 
 By [Adrian Dunkley](https://adriandunkley.net/) · [Country editions](countries/README.md)
 
+[Open the full illustrated shelf and nine book previews](https://github.com/adriandunkley/AI-Textbooks) · [Facilitator workshops](https://github.com/adriandunkley/Caribbean-AI-Playbook)
+
 Start with the decision you face. Each book opens with a short exercise you can try on paper. The links below lead to the complete book repositories.
 
 ## [Caribbean AI Playbook](https://github.com/caribbeanai/The-AI-Playbook)
@@ -51,3 +53,15 @@ Start with the decision you face. Each book opens with a short exercise you can 
 <a href="https://github.com/adriandunkley/AI-for-ADHD-"><img width="175" src="https://github.com/adriandunkley/AI-for-ADHD-/blob/main/assets/AI-for-ADHD-cover.png?raw=true" alt="AI for ADHD by Adrian Dunkley"/></a>
 
 [Where did I leave off?](https://github.com/adriandunkley/AI-for-ADHD-/tree/main/field-course) You had to stop halfway through a household task. Use a one-line note, check what changed or agree on help with someone you trust.
+
+## [The One-Person AI Business](https://github.com/adriandunkley/The-One-Person-AI-Business)
+
+<a href="https://github.com/adriandunkley/The-One-Person-AI-Business"><img width="175" src="https://github.com/adriandunkley/The-One-Person-AI-Business/blob/main/assets/cover.png?raw=true" alt="The One-Person AI Business by Adrian Dunkley"/></a>
+
+[Can a J$18,000 catalogue job pay for your time?](https://github.com/adriandunkley/The-One-Person-AI-Business/tree/main/field-course) Price the work, check each claim and decide whether to renew.
+
+## [The Caribbean AI Classroom](https://github.com/adriandunkley/AI-High-School-Curriculum)
+
+<a href="https://github.com/adriandunkley/AI-High-School-Curriculum"><img width="175" src="https://github.com/adriandunkley/AI-High-School-Curriculum/blob/main/assets/cover.webp?raw=true" alt="The Caribbean AI Classroom by Adrian Dunkley"/></a>
+
+[Did the rain gauge record zero?](https://github.com/adriandunkley/AI-High-School-Curriculum/tree/main/field-course) Compare two forecasts and show when a missing reading can change the result.

@@ -1,6 +1,6 @@
 # AI in the Caribbean and neighbouring countries
 
-By Adrian Dunkley · [Caribbean AI Playbook](../README.md) · [Browse the covers](covers.md)
+By Adrian Dunkley · [Caribbean AI Playbook](../README.md) · [Browse the covers](covers.md) · [Find a case by occupation](by-task.md)
 
 Pick a place, then try the task before you read the answer. Each chapter includes practice records, a prompt, a worked check and local sources. The [Caribbean AI Association framework](https://github.com/adriandunkley/Caribbean-AI-Association/blob/main/data/jurisdictions.csv) supplies the 35 jurisdictions and nine mainland comparisons. These groupings describe the scope of the source material.
 

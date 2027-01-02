@@ -4,7 +4,7 @@
 
 By [Adrian Dunkley](https://adriandunkley.net/)
 
-[Find your country or territory](countries/README.md) · [Run a twelve-week pilot](field-course/README.md) · [Open the CAIA research](research/README.md)
+[Find your country or territory](countries/README.md) · [Choose your occupation](countries/by-task.md) · [Run a twelve-week pilot](field-course/README.md) · [Open the CAIA research](research/README.md) · [All books](https://github.com/adriandunkley/AI-Textbooks)
 
 A ferry is late. Your guest wants to know whether a driver will wait. An AI assistant can draft the reply in seconds. Who can promise the ride? [Try the first exercise](field-course/02-brief.md) with a colleague and a printed policy.
 

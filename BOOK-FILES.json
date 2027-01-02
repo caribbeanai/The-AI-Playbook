@@ -14,7 +14,7 @@
     },
     "README.md": {
       "book_author": "Adrian Dunkley",
-      "sha256": "e94b162a6e2d818d77e9be9978ef747b5921f13011aea58722c9e2da53539969"
+      "sha256": "b82d6b879f60d3c7c182fee9906268317509fc2d6025938916f9b9b2f892ae95"
     },
     "assets/caribbean-ai-playbook-cover.png": {
       "book_author": "Adrian Dunkley",
@@ -86,7 +86,7 @@
     },
     "llms.txt": {
       "book_author": "Adrian Dunkley",
-      "sha256": "d1acdc5a311b27939e1a467f6d55b319fc0fb55851055f8f69d1d1367e95d0a1"
+      "sha256": "00dd8616db12a87fb0a7348778cebd44cf3698e85bed1355e4abb4c993c493a4"
     },
     "robots.txt": {
       "book_author": "Adrian Dunkley",
@@ -106,7 +106,7 @@
     },
     "BOOKS.md": {
       "book_author": "Adrian Dunkley",
-      "sha256": "6905ae0652eee6b072acb5610ac8f65680cac71c26ac7cfc59c765be1586fe35"
+      "sha256": "3e3cf52110b696665175dbbffb8b35df0d1c3985a3975a6d992bd7ca65cc3733"
     },
     "CITATION.cff": {
       "book_author": "Adrian Dunkley",
@@ -298,7 +298,7 @@
     },
     "countries/README.md": {
       "book_author": "Adrian Dunkley",
-      "sha256": "776e01721181b7267d5a1739ec895ca2e1906b606a6e02ae9f308896834c7b86"
+      "sha256": "80b5ef023837834469cd06913d2c242a96849e91359ec98566196296d31094f0"
     },
     "countries/anguilla/README.md": {
       "book_author": "Adrian Dunkley",
@@ -335,6 +335,10 @@
     "countries/british-virgin-islands/README.md": {
       "book_author": "Adrian Dunkley",
       "sha256": "064b01cda4af3cfbe837f5718aa2e0c1ff9f4da94ff9a7e886dc9f817da3eaca"
+    },
+    "countries/by-task.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c038902da826e3a524285783266865cf7403fdd1f29c0a06e0221e89e3b354a9"
     },
     "countries/cayman-islands/README.md": {
       "book_author": "Adrian Dunkley",
@@ -418,7 +422,7 @@
     },
     "countries/nicaragua/README.md": {
       "book_author": "Adrian Dunkley",
-      "sha256": "1ea6f1c2e6132689af23a8fd182308f349b91b0e012efc0eea6f17e4df4d5a63"
+      "sha256": "874e578da9d98dabd7d04c5c4ce083865f70d2a3039a3fb52f473a6709bf162e"
     },
     "countries/panama/README.md": {
       "book_author": "Adrian Dunkley",
@@ -446,7 +450,7 @@
     },
     "countries/saint-martin-french-part/README.md": {
       "book_author": "Adrian Dunkley",
-      "sha256": "e5173d67b9ba76856a01202ae86eaa33cc45db46c3f79f0032f43ce8f92e1fd9"
+      "sha256": "00fd5e9ba0c215a53beb118fc141f0311689d6b61439d29e9892565ac6372131"
     },
     "countries/saint-vincent-and-the-grenadines/README.md": {
       "book_author": "Adrian Dunkley",
@@ -486,11 +490,11 @@
     },
     "field-course/02-brief.md": {
       "book_author": "Adrian Dunkley",
-      "sha256": "2a08a612ff09be0f28e165e6ff09d157392d144e3b8e449a919e9315e3f6949c"
+      "sha256": "dd628bab512ff957d4da3710c2a0516943067657b8070ba2768715e59a8e3d63"
     },
     "field-course/03-trials.md": {
       "book_author": "Adrian Dunkley",
-      "sha256": "3c15effbc849000293aadb507848e2488dcaad3021c64f727358a9af8a732400"
+      "sha256": "c296a89744dafcfb6897522a62b33111963720533d4386ef7ede1df3d3bb5993"
     },
     "field-course/04-value.md": {
       "book_author": "Adrian Dunkley",
@@ -506,7 +510,7 @@
     },
     "field-course/07-workshops.md": {
       "book_author": "Adrian Dunkley",
-      "sha256": "39c7cd00e15e37cef0b0b89104db50326958be64f60b0f81e0b15afbb0ef26c8"
+      "sha256": "03180a3617285f4506f5bd57f08192db4ddd387c6dc3e5fd610cd03524fe83df"
     },
     "field-course/08-evidence.md": {
       "book_author": "Adrian Dunkley",

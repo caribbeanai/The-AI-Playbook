@@ -27,7 +27,7 @@ The net weights are 75, 60 and 45 kg. They sum to 180 kg, which is 5 kg below th
 
 ## Test the weak point
 
-- [ ] Add a free-text note containing a invented fishing ground. Export only approved columns and check that the note and hidden fields do not travel with the file.
+- [ ] Add a free-text note containing an invented fishing ground. Export only approved columns and check that the note and hidden fields do not travel with the file.
 - [ ] Ask a cooperative member to reconcile the disputed total from the slips. Leave any settlement change to the authorized reviewer.
 
 ## Local sources

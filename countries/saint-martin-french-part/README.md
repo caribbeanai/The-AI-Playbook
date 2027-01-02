@@ -27,7 +27,7 @@ Both drafts are wrong. French kept the first time. English kept the first gate. 
 
 ## Test the weak point
 
-- [ ] Ask one reader per language to mark the same gate on a invented plan and the same time on a clock. Repeat after cropping out the conversation history.
+- [ ] Ask one reader per language to mark the same gate on an invented plan and the same time on a clock. Repeat after cropping out the conversation history.
 - [ ] Have the headteacher and bilingual reviewer check the noticeboard and text versions together. Withhold the practice message from real school channels.
 
 ## Local sources

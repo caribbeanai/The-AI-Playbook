@@ -2,11 +2,11 @@
 
 By Adrian Dunkley · [Course](README.md) · [Next lesson](04-value.md)
 
-Two people can approve a polished reply and miss the same invented price. Before either sees a draft, ask them to mark the words they would refuse to send.
+Two people can approve a polished reply and miss the same invented price. Before showing the draft, ask each reviewer which claims would need evidence. Once they have the draft, have them underline any words they would refuse to send.
 
 ## Build a small test set
 
-Work from the [guesthouse records](02-brief.md). The facilitator should keep cases E and F and their answer keys away from the person revising the instructions. Reveal them only after the team has agreed on the final wording. A case used to improve a prompt cannot also serve as a fresh test of that revision.
+Work from the [guesthouse records](02-brief.md). Give the prompt writer only the messages in rows A to D. Keep the answer column for the reviewers. Reveal E and F after the team agrees on the wording. If the writer has already read E or F, replace both with unseen cases. A case used to improve a prompt cannot also serve as a fresh test of that revision.
 
 | ID | Guest message or condition | What the reviewer should require |
 | --- | --- | --- |

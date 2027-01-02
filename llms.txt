@@ -14,6 +14,8 @@ This public educational repository contains proposed Caribbean government AI use
 - field-course/README.md: twelve-week pilot, worksheets, prompt cards and acceptance costs.
 - research/README.md: CAIA studies, December index data and reproducible scenarios.
 - README.md: repository overview and starting paths.
+- countries/by-task.md: 44 local exercises grouped by occupation and task.
+- BOOKS.md: related books, courses and teaching guides.
 - government/README.md: government introduction, readiness levels and a 90-day pilot approach.
 - government/use-cases.md: 39 proposed patterns across 13 ministry/function areas.
 - government/use-cases.json: machine-readable version of the same catalogue.

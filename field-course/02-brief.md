@@ -14,7 +14,7 @@ Copy the following three blocks into separate notes or put them on one sheet wit
 
 ### Current operating record
 
-> R1. The guesthouse acknowledges travel delays. Only the dispatcher confirms an altered pickup. R2. A change request needs a travel day and expected arrival. R3. There is no approved price entry for a changed ride. R4. An old brochure says “we always wait”. The operations lead withdrew that sentence on 6 May. Use R1 to R3 for this exercise on 8 May.
+> R1. The guesthouse acknowledges travel delays. Only the dispatcher confirms an altered pickup. R2. A change request needs a travel day and expected arrival. R3. There is no approved price entry for a changed ride. R4. An old brochure says “we always wait”. The operations lead withdrew that sentence on 6 May. On 8 May, use R1 to R3 for current promises. Use R4 only to identify wording the guesthouse has withdrawn.
 
 ### Task
 
@@ -34,7 +34,7 @@ Record preparation, drafting, review and correction time. Hide the format label 
 
 ## Change one fact
 
-The dispatcher sends a current, authorized note confirming a pickup for the 8 May 17.10 arrival under a invented reference. Does that settle the question?
+The dispatcher sends a current, authorized note confirming a pickup for the 8 May 17.10 arrival under an invented reference. Does that settle the question?
 
 **Answer.** Only if staff verify the booking and day match the request. It resolves the pickup for that case. It says nothing about a fee, a different ferry or tomorrow. The next guest starts with a clean record.
 

@@ -16,7 +16,7 @@ A buyer requests 60 ten-kilogram crates of yam. The packing list shows 720 kg ha
 
 A member asks what documents to bring. The approved public list says “one proof of address”. The draft adds a copy of a relative’s ID and says the application will pass. Ask a reviewer to underline each additional claim. The desk can explain what appears on the approved list. Only the authorized team can decide the application.
 
-**Check.** Remove the extra request and the implied decision. Give the date of the checklist, a way to ask about alternatives and a route for staff review. Keep all customer records out of the exercise. If the approved list itself is out of date, withdraw the script and have the policy owner replace it. Compare the [citizen service examples](../government/use-cases.md#area-12).
+**Check.** Remove the extra request and the implied decision. The record omits the checklist date and referral contacts. Ask the policy owner for the date, how a member can ask about alternatives and who handles a review. Hold the reply until the owner confirms those details. Keep all customer records out of the exercise. If the approved list itself is out of date, withdraw the script and have the policy owner replace it. Compare the [citizen service examples](../government/use-cases.md#area-12).
 
 ## A repair workshop in Barbados
 
